@@ -3,6 +3,7 @@
 - 작업을 하기전에 Issue를 작성한다.
 - 하나의 Issue를 더 작은 단위인 작업을 나누며, 작업은 Sub Issue로 등록한다.
 - Sub Issue를 기준으로 커밋한다.
+- Issue를 처리했다면, PR을 작성해 main으로 merge한다.
 
 ## git branch 전략
 git-flow를 따른다.
